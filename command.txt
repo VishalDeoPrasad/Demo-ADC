@@ -1,0 +1,9 @@
+Step 1: python -m django startproject Flipkart
+Step 2: cd Flipkart
+Step 3: python manage.py startapp home
+Step 4: go to settings.py --> look for INSTALLED_APP
+Step 5: create a templates folder
+Step 6: Put all the html files inside the templates folder.
+Step 7: Go to urls.py --> Put paths
+Step 8: Go to views.py --> Put functions
+Step 9: python manage.py runserver
